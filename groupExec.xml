@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+<groups>
+<run>
+<include name="RT"/>
+</run>
+</groups>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.vtiger.Organization.CreateOrganization"/>
+      <class name="testNg.DataproviderTest.java"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

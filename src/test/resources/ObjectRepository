@@ -1,0 +1,4 @@
+username=id:username
+password=id:password
+loginbutton=id:login
+forgotPassword=linkText:Forgot Password
