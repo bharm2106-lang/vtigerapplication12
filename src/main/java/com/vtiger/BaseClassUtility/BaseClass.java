@@ -33,7 +33,7 @@ public class BaseClass {
 	public void configBS() throws ClassNotFoundException, SQLException 
 	{
 	   dlib.connectToDatabase();
-	   System.out.println("----Connected to Database----");
+	   System.out.println("--Connected to Database--");
 	}
 	
 	@BeforeClass
@@ -64,26 +64,26 @@ public class BaseClass {
 		String password = flib.getdataFromPropertyFile("./src/test/resources/cd.properties","password");
 		LoginPage lp = new LoginPage(driver);
 		lp.loginToApp(driver, username, password);
-		System.out.println("----logged in to application----");
+		System.out.println("--logged in to application--");
 	}
 	@AfterMethod
 	public void configAM()
 	{
 		HomePage hp = new HomePage(driver);
 		hp.logout();
-		System.out.println("--After Method-----");
+		System.out.println("--After Method--");
 	}
 	@AfterClass
 	public void configAC()
 	{
 		//driver.quit();
-		System.out.println("----close the browser----");
+		System.out.println("--close the browser--");
 	}
 	@AfterSuite
 	public void configAS() throws SQLException
 	{
 		dlib.closeDataBase();
-		System.out.println("----Dissconnect from database----");
+		System.out.println("--Dissconnect from database--");
 	}
 
 }
